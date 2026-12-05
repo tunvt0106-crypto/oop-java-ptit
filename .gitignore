@@ -1,0 +1,13 @@
+# Compiled Java files
+*.class
+
+# Build output
+target/
+out/
+build/
+.gradle/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
